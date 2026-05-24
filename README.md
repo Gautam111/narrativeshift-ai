@@ -4,8 +4,8 @@
 
 > *"Most listening tools tell you what happened. NarrativeShift tells you what's about to."*
 
-<img width="742" height="882" alt="Demo1" src="https://github.com/user-attachments/assets/aa43f18c-0ae1-4c8e-a1a3-b595e1762f31" />
 <img width="1823" height="917" alt="Demo2" src="https://github.com/user-attachments/assets/fb323cbe-fbed-496a-87a2-e9a204ccef1b" />
+<img width="742" height="882" alt="Demo1" src="https://github.com/user-attachments/assets/aa43f18c-0ae1-4c8e-a1a3-b595e1762f31" />
 ---
 
 ## What It Does
